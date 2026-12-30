@@ -1,7 +1,7 @@
 # BÀI LÀM PHA 2 – HACKATHON 01 (ĐỀ ÔN TẬP)
 
 - **Mã đề:** Ôn tập
-- **Họ tên:*QUân*
+- **Họ tên:*QUân lê*
 - **Lớp:**
 - **Link repository:**
 - **Công cụ AI đã dùng (ChatGPT/Claude/Gemini):**
