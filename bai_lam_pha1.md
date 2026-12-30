@@ -1,7 +1,7 @@
 # BÀI LÀM PHA 1 – HACKATHON 01 (ĐỀ ÔN TẬP)
 
 - **Mã đề:** Ôn tập
-- **Họ tên:**
+- **Họ tên:*i*
 - **Lớp:**
 - **Link repository:**
 - **Hệ điều hành (Windows/macOS):**
